@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>红楼梦知识图谱可视化</title>
+<script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.6/dist/vis-network.min.js"></script>
+<style>
+  body { margin: 0; font-family: sans-serif; display: flex; height: 100vh; }
+  #sidebar { width: 320px; padding: 16px; background: #1a1a2e; color: #eee; overflow-y: auto; }
+  #sidebar h2 { color: #e94560; margin-top: 0; }
+  #sidebar input { width: 90%; padding: 8px; margin: 8px 0; border: 1px solid #333; border-radius: 4px; background: #16213e; color: #eee; }
+  #sidebar select, #sidebar button { padding: 8px; margin: 4px 0; border-radius: 4px; }
+  #sidebar button { background: #e94560; color: white; border: none; cursor: pointer; width: 100%; }
+  #sidebar button:hover { background: #c73e54; }
+  #network { flex: 1; background: #0f0f23; }
+  .legend { font-size: 12px; margin-top: 12px; }
+  .legend span { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 4px; }
+  .stats { font-size: 12px; color: #aaa; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div id="sidebar">
+  <h2>红楼梦 知识图谱</h2>
+  <input id="entity" type="text" placeholder="输入实体名，如 贾宝玉" value="贾宝玉">
+  <select id="memory">
+    <option value="semantic">Semantic Memory</option>
+    <option value="paragraph">Episodic (Paragraph)</option>
+    <option value="chapter">Episodic (Chapter)</option>
+  </select>
+  <button onclick="loadGraph()">查询图谱</button>
+  <div class="stats" id="stats"></div>
+  <div class="legend">
+    <div><span style="background:#e94560"></span> person</div>
+    <div><span style="background:#0f3460"></span> place</div>
+    <div><span style="background:#16c79a"></span> object</div>
+    <div><span style="background:#f5a623"></span> concept</div>
+    <div><span style="background:#7b2ff7"></span> group</div>
+    <div><span style="background:#aaa"></span> other</div>
+  </div>
+</div>
+<div id="network"></div>
+
+<script>
+const colors = {
+  person: '#e94560', place: '#0f3460', object: '#16c79a',
+  concept: '#f5a623', group: '#7b2ff7'
+};
+
+const network = new vis.Network(
+  document.getElementById('network'),
+  { nodes: [], edges: [] },
+  {
+    nodes: { shape: 'dot', size: 20, font: { color: '#eee', size: 14 }, borderWidth: 2 },
+    edges: { arrows: 'to', font: { color: '#aaa', size: 11, align: 'middle' }, color: { color: '#555', highlight: '#e94560' }, smooth: { type: 'curvedCW', roundness: 0.15 } },
+    physics: { forceAtlas2Based: { springLength: 150, gravitationalConstant: -20 } },
+    interaction: { hover: true, tooltipDelay: 100 }
+  }
+);
+
+async function loadGraph() {
+  const entity = document.getElementById('entity').value.trim();
+  const memory = document.getElementById('memory').value;
+  if (!entity) return;
+  try {
+    const resp = await fetch(`/api/graph/subgraph?entity=${encodeURIComponent(entity)}&memory=${memory}&depth=3`);
+    const data = await resp.json();
+    const nodes = data.nodes.map(n => ({
+      id: n.id, label: n.label || n.id,
+      color: { background: colors[n.type] || '#aaa', border: '#fff' },
+      size: n.id === entity ? 30 : 18,
+      title: `${n.label}\ntype: ${n.type || 'unknown'}`
+    }));
+    const edges = data.edges.map((e, i) => ({
+      id: `${e.source}_${e.target}_${i}`,
+      from: e.source, to: e.target,
+      label: e.predicate || '',
+      title: `${e.triple_id || ''}\n${e.category || ''}`
+    }));
+    network.setData({ nodes: new vis.DataSet(nodes), edges: new vis.DataSet(edges) });
+    document.getElementById('stats').innerHTML = `Nodes: ${nodes.length} | Edges: ${edges.length}`;
+  } catch(e) {
+    document.getElementById('stats').innerHTML = 'Error: ' + e.message;
+  }
+}
+
+loadGraph();
+</script>
+</body>
+</html>

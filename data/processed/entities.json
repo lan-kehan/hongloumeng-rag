@@ -1,0 +1,1754 @@
+[
+  {
+    "canonical_name": "甄士隐",
+    "aliases": [
+      "甄士隱",
+      "甄爷",
+      "甄士隐",
+      "士隐"
+    ],
+    "entity_type": "person",
+    "description": "书中第一回登场的人物，名字寓意‘真事隐’，是贾雨村的朋友，经历梦幻后看破红尘。"
+  },
+  {
+    "canonical_name": "贾雨村",
+    "aliases": [
+      "本府太爷",
+      "知府",
+      "雨村",
+      "新太爷",
+      "賈雨村",
+      "时飞",
+      "贾爷",
+      "贾化"
+    ],
+    "entity_type": "person",
+    "description": "书中重要人物，名字寓意‘假语村’，出身贫寒，后中举做官，与甄士隐相交。"
+  },
+  {
+    "canonical_name": "女娲氏",
+    "aliases": [
+      "女媧氏",
+      "媧皇氏"
+    ],
+    "entity_type": "person",
+    "description": "神话人物，炼石补天，书中提及她炼石三万六千五百零一块，剩一块未用。"
+  },
+  {
+    "canonical_name": "茫茫大士",
+    "aliases": [
+      "茫茫大士"
+    ],
+    "entity_type": "person",
+    "description": "僧道之一，与渺渺真人一同携顽石入红尘，是超自然人物。"
+  },
+  {
+    "canonical_name": "渺渺真人",
+    "aliases": [
+      "渺渺真人"
+    ],
+    "entity_type": "person",
+    "description": "僧道之一，与茫茫大士同行，协助将顽石化为美玉带入人间。"
+  },
+  {
+    "canonical_name": "空空道人",
+    "aliases": [
+      "空空道人"
+    ],
+    "entity_type": "person",
+    "description": "访道求仙的道人，发现大荒山青埂峰下的石头并抄录故事。"
+  },
+  {
+    "canonical_name": "石头",
+    "aliases": [
+      "頑石",
+      "石頭",
+      "此石",
+      "大石"
+    ],
+    "entity_type": "object",
+    "description": "女娲补天所剩之石，经修炼通灵，化为美玉，是《红楼梦》故事的载体。"
+  },
+  {
+    "canonical_name": "大荒山",
+    "aliases": [
+      "大荒山"
+    ],
+    "entity_type": "place",
+    "description": "神话中的山名，女娲炼石补天之处，石头最初所在。"
+  },
+  {
+    "canonical_name": "无稽崖",
+    "aliases": [
+      "無稽崖"
+    ],
+    "entity_type": "place",
+    "description": "大荒山中的崖名，女娲在此炼石。"
+  },
+  {
+    "canonical_name": "青埂峰",
+    "aliases": [
+      "青埂峰"
+    ],
+    "entity_type": "place",
+    "description": "大荒山无稽崖下的山峰，石头被弃之处，空空道人发现石头的地方。"
+  },
+  {
+    "canonical_name": "红楼梦",
+    "aliases": [
+      "紅樓夢",
+      "石頭記"
+    ],
+    "entity_type": "object",
+    "description": "本书书名，又名《石头记》，是曹雪芹所著的长篇小说。"
+  },
+  {
+    "canonical_name": "Project Gutenberg",
+    "aliases": [
+      "Project Gutenberg"
+    ],
+    "entity_type": "group",
+    "description": "提供电子书的组织，本文本来自其发布的《红楼梦》电子版。"
+  },
+  {
+    "canonical_name": "曹雪芹",
+    "aliases": [
+      "Xueqin Cao"
+    ],
+    "entity_type": "person",
+    "description": "《红楼梦》的作者，清代小说家。"
+  },
+  {
+    "canonical_name": "通灵",
+    "aliases": [
+      "通靈"
+    ],
+    "entity_type": "concept",
+    "description": "指石头通灵性，能幻化入世，是全书的核心概念。"
+  },
+  {
+    "canonical_name": "红尘",
+    "aliases": [
+      "紅塵"
+    ],
+    "entity_type": "concept",
+    "description": "指人间世俗世界，石头向往的荣华富贵之地。"
+  },
+  {
+    "canonical_name": "温柔富贵乡",
+    "aliases": [
+      "溫柔富貴鄉"
+    ],
+    "entity_type": "concept",
+    "description": "指人间享乐之地，石头被携往之处。"
+  },
+  {
+    "canonical_name": "昌明隆盛之邦",
+    "aliases": [
+      "昌明隆盛之邦"
+    ],
+    "entity_type": "concept",
+    "description": "指繁荣昌盛的国家，石头被携往之地。"
+  },
+  {
+    "canonical_name": "诗礼簪缨之族",
+    "aliases": [
+      "詩禮簪纓之族"
+    ],
+    "entity_type": "concept",
+    "description": "指书香门第、官宦之家，石头被携往的家族。"
+  },
+  {
+    "canonical_name": "花柳繁华地",
+    "aliases": [
+      "花柳繁華地"
+    ],
+    "entity_type": "concept",
+    "description": "指繁华热闹之地，石头被携往之处。"
+  },
+  {
+    "canonical_name": "班姑",
+    "aliases": [
+      "班姑"
+    ],
+    "entity_type": "person",
+    "description": "指汉代才女班昭，书中提及作为女子才德的比较对象。"
+  },
+  {
+    "canonical_name": "蔡女",
+    "aliases": [
+      "蔡女"
+    ],
+    "entity_type": "person",
+    "description": "指汉代才女蔡文姬，书中提及作为女子才德的比较对象。"
+  },
+  {
+    "canonical_name": "潘安",
+    "aliases": [
+      "潘安"
+    ],
+    "entity_type": "person",
+    "description": "古代美男子，书中提及作为才子佳人小说的典型人物。"
+  },
+  {
+    "canonical_name": "子建",
+    "aliases": [
+      "子建"
+    ],
+    "entity_type": "person",
+    "description": "指曹植，字子建，古代才子，书中提及作为才子佳人小说的典型人物。"
+  },
+  {
+    "canonical_name": "西子",
+    "aliases": [
+      "西子"
+    ],
+    "entity_type": "person",
+    "description": "指西施，古代美女，书中提及作为才子佳人小说的典型人物。"
+  },
+  {
+    "canonical_name": "文君",
+    "aliases": [
+      "文君"
+    ],
+    "entity_type": "person",
+    "description": "指卓文君，古代才女，书中提及作为才子佳人小说的典型人物。"
+  },
+  {
+    "canonical_name": "美玉",
+    "aliases": [
+      "鮮明瑩洁的美玉",
+      "扇墜大小的可佩可拿"
+    ],
+    "entity_type": "object",
+    "description": "石头被僧道幻化后的形态，成为宝玉佩戴之物。"
+  },
+  {
+    "canonical_name": "偈",
+    "aliases": [
+      "偈"
+    ],
+    "entity_type": "object",
+    "description": "石头上的诗偈，表达无材补天、枉入红尘之意。"
+  },
+  {
+    "canonical_name": "神瑛侍者",
+    "aliases": [
+      "神瑛侍者"
+    ],
+    "entity_type": "person",
+    "description": "赤瑕宫的神瑛侍者，以甘露灌溉绛珠草，后凡心偶炽下凡造历幻缘。"
+  },
+  {
+    "canonical_name": "绛珠仙子",
+    "aliases": [
+      "绛珠草",
+      "绛珠仙子"
+    ],
+    "entity_type": "person",
+    "description": "西方灵河岸三生石畔的绛珠草，受神瑛侍者甘露灌溉，修成女体，愿以眼泪还债。"
+  },
+  {
+    "canonical_name": "警幻仙子",
+    "aliases": [
+      "警幻"
+    ],
+    "entity_type": "person",
+    "description": "警幻仙子，掌管太虚幻境，为神瑛侍者与绛珠仙子等下凡之事挂号。"
+  },
+  {
+    "canonical_name": "英莲",
+    "aliases": [
+      "英莲"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐之女，被僧道预言‘有命无运’，后于元宵节丢失。"
+  },
+  {
+    "canonical_name": "甄家丫鬟",
+    "aliases": [
+      "丫鬟"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐家的丫鬟，在窗外擷花，被贾雨村看见并误认为知己。"
+  },
+  {
+    "canonical_name": "癞头僧",
+    "aliases": [
+      "那僧",
+      "僧"
+    ],
+    "entity_type": "person",
+    "description": "癞头跣脚的僧人，与跛足道人一同出现，预言英莲命运，携通灵宝玉入世。"
+  },
+  {
+    "canonical_name": "跛足道人",
+    "aliases": [
+      "那道",
+      "跛足道人",
+      "疯道人",
+      "疯跛道人",
+      "道人"
+    ],
+    "entity_type": "person",
+    "description": "跛足蓬头的道人，与癞头僧同行，商议下世度脱之事。"
+  },
+  {
+    "canonical_name": "严老爷",
+    "aliases": [
+      "严老爷"
+    ],
+    "entity_type": "person",
+    "description": "来访甄士隐的客人，仅提及名号。"
+  },
+  {
+    "canonical_name": "奶母",
+    "aliases": [
+      "奶母"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐家的奶母，抱着英莲出现。"
+  },
+  {
+    "canonical_name": "小童",
+    "aliases": [
+      "小童"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐家中的小童，为贾雨村献茶并通报消息。"
+  },
+  {
+    "canonical_name": "家人",
+    "aliases": [
+      "家人"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐家的仆人，飞报严老爷来访。"
+  },
+  {
+    "canonical_name": "西方灵河岸",
+    "aliases": [
+      "灵河岸"
+    ],
+    "entity_type": "place",
+    "description": "神话中的地点，三生石畔，绛珠草生长之处。"
+  },
+  {
+    "canonical_name": "三生石",
+    "aliases": [
+      "三生石畔"
+    ],
+    "entity_type": "place",
+    "description": "西方灵河岸边的石头，绛珠草生长于其畔。"
+  },
+  {
+    "canonical_name": "赤瑕宫",
+    "aliases": [
+      "赤瑕宫"
+    ],
+    "entity_type": "place",
+    "description": "神瑛侍者所在的宫殿。"
+  },
+  {
+    "canonical_name": "离恨天",
+    "aliases": [
+      "离恨天外"
+    ],
+    "entity_type": "place",
+    "description": "绛珠仙子修成女体后游历之处。"
+  },
+  {
+    "canonical_name": "警幻仙子宫",
+    "aliases": [
+      "警幻仙子宫中"
+    ],
+    "entity_type": "place",
+    "description": "警幻仙子居住的宫殿，办理下凡挂号事宜。"
+  },
+  {
+    "canonical_name": "太虚幻境",
+    "aliases": [
+      "太虚幻境"
+    ],
+    "entity_type": "place",
+    "description": "僧道与甄士隐所见的大石牌坊上的幻境，上有对联。"
+  },
+  {
+    "canonical_name": "葫芦庙",
+    "aliases": [
+      "葫芦庙"
+    ],
+    "entity_type": "place",
+    "description": "甄士隐隔壁的庙宇，贾雨村寄居之处。"
+  },
+  {
+    "canonical_name": "胡州",
+    "aliases": [
+      "胡州"
+    ],
+    "entity_type": "place",
+    "description": "贾雨村的原籍。"
+  },
+  {
+    "canonical_name": "北邙山",
+    "aliases": [
+      "北邙山"
+    ],
+    "entity_type": "place",
+    "description": "道人约定三劫后与僧相会的地点。"
+  },
+  {
+    "canonical_name": "通灵宝玉",
+    "aliases": [
+      "蠢物",
+      "五彩晶莹的玉",
+      "玉",
+      "鲜明美玉"
+    ],
+    "entity_type": "object",
+    "description": "僧道所携的宝物，上刻‘通灵宝玉’四字，后成为贾宝玉的佩玉。"
+  },
+  {
+    "canonical_name": "甘露",
+    "aliases": [
+      "甘露"
+    ],
+    "entity_type": "object",
+    "description": "神瑛侍者灌溉绛珠草所用的神水。"
+  },
+  {
+    "canonical_name": "蜜青果",
+    "aliases": [
+      "蜜青果"
+    ],
+    "entity_type": "object",
+    "description": "绛珠仙子所食的仙果。"
+  },
+  {
+    "canonical_name": "灌愁海水",
+    "aliases": [
+      "灌愁海水"
+    ],
+    "entity_type": "object",
+    "description": "绛珠仙子所饮的仙水。"
+  },
+  {
+    "canonical_name": "眼泪",
+    "aliases": [
+      "眼泪"
+    ],
+    "entity_type": "object",
+    "description": "绛珠仙子用以偿还神瑛侍者灌溉之恩的凡间泪水。"
+  },
+  {
+    "canonical_name": "风流冤家",
+    "aliases": [
+      "风流冤家",
+      "风流孽鬼",
+      "一干人"
+    ],
+    "entity_type": "group",
+    "description": "伴随神瑛侍者和绛珠仙子下凡的一群风流人物。"
+  },
+  {
+    "canonical_name": "情痴色鬼",
+    "aliases": [
+      "情痴色鬼"
+    ],
+    "entity_type": "group",
+    "description": "僧道所提及的入世之人，与前人不同。"
+  },
+  {
+    "canonical_name": "贤愚不肖者",
+    "aliases": [
+      "贤愚不肖者"
+    ],
+    "entity_type": "group",
+    "description": "僧道所提及的入世之人，涵盖各种类型。"
+  },
+  {
+    "canonical_name": "因果",
+    "aliases": [
+      "因果"
+    ],
+    "entity_type": "concept",
+    "description": "僧道所谈的佛教因果报应之理。"
+  },
+  {
+    "canonical_name": "玄机",
+    "aliases": [
+      "玄机"
+    ],
+    "entity_type": "concept",
+    "description": "不可预泄的天机。"
+  },
+  {
+    "canonical_name": "幻缘",
+    "aliases": [
+      "幻缘"
+    ],
+    "entity_type": "concept",
+    "description": "神瑛侍者下凡所经历的虚幻缘分。"
+  },
+  {
+    "canonical_name": "还泪之说",
+    "aliases": [
+      "还泪之说"
+    ],
+    "entity_type": "concept",
+    "description": "绛珠仙子以眼泪偿还灌溉之恩的独特故事。"
+  },
+  {
+    "canonical_name": "风月故事",
+    "aliases": [
+      "风月事故"
+    ],
+    "entity_type": "concept",
+    "description": "僧道批评以往的风月故事过于简略，未写儿女真情。"
+  },
+  {
+    "canonical_name": "功德",
+    "aliases": [
+      "功德"
+    ],
+    "entity_type": "concept",
+    "description": "僧道欲下世度脱几人以积累功德。"
+  },
+  {
+    "canonical_name": "火坑",
+    "aliases": [
+      "火坑"
+    ],
+    "entity_type": "concept",
+    "description": "比喻人世苦难，僧道劝甄士隐跳出火坑。"
+  },
+  {
+    "canonical_name": "大比",
+    "aliases": [
+      "大比"
+    ],
+    "entity_type": "concept",
+    "description": "科举考试中的乡试或会试，甄士隐劝贾雨村趁大比之年入都。"
+  },
+  {
+    "canonical_name": "春闱",
+    "aliases": [
+      "春闱"
+    ],
+    "entity_type": "concept",
+    "description": "春季举行的会试，甄士隐鼓励贾雨村参加。"
+  },
+  {
+    "canonical_name": "封氏",
+    "aliases": [
+      "甄家娘子",
+      "封氏"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐之妻，封肃之女。"
+  },
+  {
+    "canonical_name": "封肃",
+    "aliases": [
+      "封肃"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐的岳父，封氏之父，势利小人。"
+  },
+  {
+    "canonical_name": "娇杏",
+    "aliases": [
+      "娇杏",
+      "甄家大丫鬟"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐家的大丫鬟，后嫁贾雨村，成为正室夫人。"
+  },
+  {
+    "canonical_name": "林如海",
+    "aliases": [
+      "妹丈",
+      "林公",
+      "巡盐御史",
+      "鹾政",
+      "林如海",
+      "林海",
+      "父",
+      "巡鹽御史",
+      "如海"
+    ],
+    "entity_type": "person",
+    "description": "名林海，表字如海，前科探花，兰台寺大夫，钦点巡盐御史，林黛玉之父。"
+  },
+  {
+    "canonical_name": "贾氏",
+    "aliases": [
+      "贾氏夫人",
+      "贾夫人"
+    ],
+    "entity_type": "person",
+    "description": "林如海之嫡妻，林黛玉之母，后病逝。"
+  },
+  {
+    "canonical_name": "林黛玉",
+    "aliases": [
+      "妹妹",
+      "林姑娘",
+      "黛玉",
+      "女学生"
+    ],
+    "entity_type": "person",
+    "description": "林如海与贾氏之女，乳名黛玉，年方五岁，聪慧体弱。"
+  },
+  {
+    "canonical_name": "冷子兴",
+    "aliases": [
+      "子兴",
+      "冷子兴"
+    ],
+    "entity_type": "person",
+    "description": "都中古董行贸易商，贾雨村旧识，演说荣国府。"
+  },
+  {
+    "canonical_name": "龙钟老僧",
+    "aliases": [
+      "龙钟老僧",
+      "老僧"
+    ],
+    "entity_type": "person",
+    "description": "智通寺中煮粥的老僧，既聋且昏。"
+  },
+  {
+    "canonical_name": "甄家丫鬟（旧日）",
+    "aliases": [
+      "丫鬟",
+      "旧日的丫鬟"
+    ],
+    "entity_type": "person",
+    "description": "甄士隐家原有的两个丫鬟，后随封氏度日。"
+  },
+  {
+    "canonical_name": "林如海之子（已故）",
+    "aliases": [
+      "三岁之子"
+    ],
+    "entity_type": "person",
+    "description": "林如海三岁夭折的儿子。"
+  },
+  {
+    "canonical_name": "林如海之姬妾",
+    "aliases": [
+      "姬妾"
+    ],
+    "entity_type": "person",
+    "description": "林如海的几房姬妾。"
+  },
+  {
+    "canonical_name": "贾雨村嫡妻",
+    "aliases": [
+      "嫡妻"
+    ],
+    "entity_type": "person",
+    "description": "贾雨村原配，后染疾去世。"
+  },
+  {
+    "canonical_name": "贾雨村子",
+    "aliases": [
+      "一子"
+    ],
+    "entity_type": "person",
+    "description": "娇杏为贾雨村所生之子。"
+  },
+  {
+    "canonical_name": "公差",
+    "aliases": [
+      "公人",
+      "军牢快手"
+    ],
+    "entity_type": "person",
+    "description": "本府太爷派来传唤的差役。"
+  },
+  {
+    "canonical_name": "封家人",
+    "aliases": [
+      "封家人"
+    ],
+    "entity_type": "group",
+    "description": "封肃家中众人。"
+  },
+  {
+    "canonical_name": "本府官员",
+    "aliases": [
+      "官员",
+      "上司"
+    ],
+    "entity_type": "group",
+    "description": "贾雨村任职本府时的同僚及上司。"
+  },
+  {
+    "canonical_name": "街坊",
+    "aliases": [
+      "众人",
+      "街坊"
+    ],
+    "entity_type": "group",
+    "description": "甄士隐出家时围观的街坊邻居。"
+  },
+  {
+    "canonical_name": "姑苏",
+    "aliases": [
+      "姑苏"
+    ],
+    "entity_type": "place",
+    "description": "林如海的原籍，今苏州一带。"
+  },
+  {
+    "canonical_name": "扬州",
+    "aliases": [
+      "维扬",
+      "揚州"
+    ],
+    "entity_type": "place",
+    "description": "林如海任巡盐御史之地，贾夫人仙逝之处。"
+  },
+  {
+    "canonical_name": "都中",
+    "aliases": [
+      "都中"
+    ],
+    "entity_type": "place",
+    "description": "京城，冷子兴贸易之处。"
+  },
+  {
+    "canonical_name": "智通寺",
+    "aliases": [
+      "智通寺"
+    ],
+    "entity_type": "place",
+    "description": "贾雨村在郭外所见的一座破旧寺庙。"
+  },
+  {
+    "canonical_name": "村肆",
+    "aliases": [
+      "村肆"
+    ],
+    "entity_type": "place",
+    "description": "乡村酒肆，贾雨村与冷子兴相遇之处。"
+  },
+  {
+    "canonical_name": "荣国府",
+    "aliases": [
+      "荣国府",
+      "荣府"
+    ],
+    "entity_type": "place",
+    "description": "冷子兴演说中的贾府之一。"
+  },
+  {
+    "canonical_name": "《好了歌》",
+    "aliases": [
+      "好了歌",
+      "歌儿"
+    ],
+    "entity_type": "object",
+    "description": "跛足道人所唱的歌，阐述‘好’与‘了’的哲理。"
+  },
+  {
+    "canonical_name": "褡裢",
+    "aliases": [
+      "褡裢"
+    ],
+    "entity_type": "object",
+    "description": "跛足道人肩上的布袋，被甄士隐抢去。"
+  },
+  {
+    "canonical_name": "拐杖",
+    "aliases": [
+      "拐杖"
+    ],
+    "entity_type": "object",
+    "description": "甄士隐拄的拐杖。"
+  },
+  {
+    "canonical_name": "大轿",
+    "aliases": [
+      "大轿"
+    ],
+    "entity_type": "object",
+    "description": "新太爷（贾雨村）所乘的官轿。"
+  },
+  {
+    "canonical_name": "小轿",
+    "aliases": [
+      "小轿"
+    ],
+    "entity_type": "object",
+    "description": "送娇杏进贾雨村家的轿子。"
+  },
+  {
+    "canonical_name": "银子",
+    "aliases": [
+      "二两银子",
+      "百金"
+    ],
+    "entity_type": "object",
+    "description": "贾雨村赠予封肃及甄家的银两。"
+  },
+  {
+    "canonical_name": "锦缎",
+    "aliases": [
+      "四匹锦缎"
+    ],
+    "entity_type": "object",
+    "description": "贾雨村答谢甄家的礼物。"
+  },
+  {
+    "canonical_name": "密书",
+    "aliases": [
+      "密书"
+    ],
+    "entity_type": "object",
+    "description": "贾雨村写给封肃的密信，提及要娇杏作二房。"
+  },
+  {
+    "canonical_name": "对联",
+    "aliases": [
+      "对联"
+    ],
+    "entity_type": "object",
+    "description": "智通寺门旁的旧破对联：‘身后有余忘缩手，眼前无路想回头’。"
+  },
+  {
+    "canonical_name": "《好了歌》解注",
+    "aliases": [
+      "解注"
+    ],
+    "entity_type": "object",
+    "description": "甄士隐对《好了歌》的注解词。"
+  },
+  {
+    "canonical_name": "神仙",
+    "aliases": [
+      "神仙"
+    ],
+    "entity_type": "concept",
+    "description": "《好了歌》中提到的神仙境界。"
+  },
+  {
+    "canonical_name": "功名",
+    "aliases": [
+      "功名"
+    ],
+    "entity_type": "concept",
+    "description": "《好了歌》中世人忘不了的功名利禄。"
+  },
+  {
+    "canonical_name": "金银",
+    "aliases": [
+      "金银"
+    ],
+    "entity_type": "concept",
+    "description": "《好了歌》中世人忘不了的财富。"
+  },
+  {
+    "canonical_name": "姣妻",
+    "aliases": [
+      "姣妻"
+    ],
+    "entity_type": "concept",
+    "description": "《好了歌》中世人忘不了的娇妻。"
+  },
+  {
+    "canonical_name": "儿孙",
+    "aliases": [
+      "儿孙"
+    ],
+    "entity_type": "concept",
+    "description": "《好了歌》中世人忘不了的子孙。"
+  },
+  {
+    "canonical_name": "宿慧",
+    "aliases": [
+      "宿慧"
+    ],
+    "entity_type": "concept",
+    "description": "甄士隐本有的前世智慧，使他能彻悟。"
+  },
+  {
+    "canonical_name": "大比之期",
+    "aliases": [
+      "大比"
+    ],
+    "entity_type": "concept",
+    "description": "科举考试之期，贾雨村在此期中了进士。"
+  },
+  {
+    "canonical_name": "革职",
+    "aliases": [
+      "革职"
+    ],
+    "entity_type": "concept",
+    "description": "贾雨村因贪酷被上司参劾而革去官职。"
+  },
+  {
+    "canonical_name": "巡盐御史",
+    "aliases": [
+      "巡盐御史"
+    ],
+    "entity_type": "concept",
+    "description": "林如海被钦点的官职，负责巡查盐政。"
+  },
+  {
+    "canonical_name": "西宾",
+    "aliases": [
+      "西宾"
+    ],
+    "entity_type": "concept",
+    "description": "家塾教师，贾雨村在林如海家担任此职。"
+  },
+  {
+    "canonical_name": "守制",
+    "aliases": [
+      "守制"
+    ],
+    "entity_type": "concept",
+    "description": "林黛玉为母守丧的礼制。"
+  },
+  {
+    "canonical_name": "贾敬",
+    "aliases": [
+      "敬老爹"
+    ],
+    "entity_type": "person",
+    "description": "宁国府贾代化之子，贾珍之父，一味好道，不理家事。"
+  },
+  {
+    "canonical_name": "贾珍",
+    "aliases": [
+      "珍爷"
+    ],
+    "entity_type": "person",
+    "description": "宁国府贾敬之子，袭官，荒淫享乐，宁国府实际当家人。"
+  },
+  {
+    "canonical_name": "贾蓉",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "贾珍之子，十六岁，秦可卿之夫。"
+  },
+  {
+    "canonical_name": "贾代善",
+    "aliases": [
+      "代善"
+    ],
+    "entity_type": "person",
+    "description": "荣国府贾母之夫，贾赦、贾政之父，已去世。"
+  },
+  {
+    "canonical_name": "贾母",
+    "aliases": [
+      "老祖宗",
+      "老太太",
+      "外祖母",
+      "史老夫人",
+      "太夫人",
+      "祖母",
+      "史老太君",
+      "史氏太君"
+    ],
+    "entity_type": "person",
+    "description": "荣国府最高辈分的老夫人，史侯家小姐，极疼爱宝玉和孙女们。"
+  },
+  {
+    "canonical_name": "贾赦",
+    "aliases": [
+      "大舅",
+      "赦老",
+      "贾赦",
+      "赦公"
+    ],
+    "entity_type": "person",
+    "description": "贾代善长子，袭官，好色贪财。"
+  },
+  {
+    "canonical_name": "贾政",
+    "aliases": [
+      "政老爹",
+      "二舅",
+      "贾政",
+      "政老",
+      "政公"
+    ],
+    "entity_type": "person",
+    "description": "贾代善次子，酷喜读书，为人端方正直，官至员外郎。"
+  },
+  {
+    "canonical_name": "王夫人",
+    "aliases": [
+      "王氏",
+      "太太",
+      "二舅母"
+    ],
+    "entity_type": "person",
+    "description": "贾政之妻，贾珠、元春、宝玉之母。"
+  },
+  {
+    "canonical_name": "贾珠",
+    "aliases": [
+      "珠大哥"
+    ],
+    "entity_type": "person",
+    "description": "贾政与王夫人长子，十四岁进学，不到二十岁病亡，遗有一子。"
+  },
+  {
+    "canonical_name": "贾元春",
+    "aliases": [
+      "元春",
+      "大小姐"
+    ],
+    "entity_type": "person",
+    "description": "贾政长女，生于大年初一，因贤孝才德选入宫作女史。"
+  },
+  {
+    "canonical_name": "贾宝玉",
+    "aliases": [
+      "宝玉",
+      "玉儿",
+      "衔玉之儿"
+    ],
+    "entity_type": "person",
+    "description": "贾政与王夫人次子，衔玉而生，性情乖张，爱女儿厌男人。"
+  },
+  {
+    "canonical_name": "贾迎春",
+    "aliases": [
+      "迎春",
+      "第一个",
+      "二小姐"
+    ],
+    "entity_type": "person",
+    "description": "贾赦之妾所出，性格懦弱，贾府二小姐。"
+  },
+  {
+    "canonical_name": "贾探春",
+    "aliases": [
+      "第二个",
+      "三小姐",
+      "探春"
+    ],
+    "entity_type": "person",
+    "description": "贾政庶女，精明能干，贾府三小姐。"
+  },
+  {
+    "canonical_name": "贾惜春",
+    "aliases": [
+      "惜春",
+      "第三个",
+      "四小姐"
+    ],
+    "entity_type": "person",
+    "description": "宁国府贾珍之胞妹，贾府四小姐，后出家为尼。"
+  },
+  {
+    "canonical_name": "贾敏",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "贾代善与贾母之女，林黛玉之母，已亡故。"
+  },
+  {
+    "canonical_name": "贾琏",
+    "aliases": [
+      "璉爷",
+      "贾琏"
+    ],
+    "entity_type": "person",
+    "description": "贾赦之子，捐同知，善于机变，娶王熙凤为妻。"
+  },
+  {
+    "canonical_name": "王熙凤",
+    "aliases": [
+      "璉嫂子",
+      "令夫人",
+      "熙凤",
+      "凤辣子",
+      "泼皮破落户儿"
+    ],
+    "entity_type": "person",
+    "description": "王夫人内侄女，贾琏之妻，精明强干，心机深细。"
+  },
+  {
+    "canonical_name": "甄宝玉",
+    "aliases": [
+      "异样孩子",
+      "学生"
+    ],
+    "entity_type": "person",
+    "description": "金陵甄家之子，与贾宝玉性情相似，爱女儿，行为乖张。"
+  },
+  {
+    "canonical_name": "尧",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "古代圣王，大仁者。"
+  },
+  {
+    "canonical_name": "舜",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "古代圣王，大仁者。"
+  },
+  {
+    "canonical_name": "禹",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "古代圣王，大仁者。"
+  },
+  {
+    "canonical_name": "汤",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "商朝开国君主，大仁者。"
+  },
+  {
+    "canonical_name": "文王",
+    "aliases": [
+      "文"
+    ],
+    "entity_type": "person",
+    "description": "周文王，大仁者。"
+  },
+  {
+    "canonical_name": "武王",
+    "aliases": [
+      "武"
+    ],
+    "entity_type": "person",
+    "description": "周武王，大仁者。"
+  },
+  {
+    "canonical_name": "周公",
+    "aliases": [
+      "周"
+    ],
+    "entity_type": "person",
+    "description": "周公旦，大仁者。"
+  },
+  {
+    "canonical_name": "召公",
+    "aliases": [
+      "召"
+    ],
+    "entity_type": "person",
+    "description": "召公奭，大仁者。"
+  },
+  {
+    "canonical_name": "孔子",
+    "aliases": [
+      "孔"
+    ],
+    "entity_type": "person",
+    "description": "儒家创始人，大仁者。"
+  },
+  {
+    "canonical_name": "孟子",
+    "aliases": [
+      "孟"
+    ],
+    "entity_type": "person",
+    "description": "儒家代表人物，大仁者。"
+  },
+  {
+    "canonical_name": "董仲舒",
+    "aliases": [
+      "董"
+    ],
+    "entity_type": "person",
+    "description": "汉代儒家学者，大仁者。"
+  },
+  {
+    "canonical_name": "韩愈",
+    "aliases": [
+      "韓"
+    ],
+    "entity_type": "person",
+    "description": "唐代文学家，大仁者。"
+  },
+  {
+    "canonical_name": "周敦颐",
+    "aliases": [
+      "周"
+    ],
+    "entity_type": "person",
+    "description": "宋代理学家，大仁者。"
+  },
+  {
+    "canonical_name": "程颢/程颐",
+    "aliases": [
+      "程"
+    ],
+    "entity_type": "person",
+    "description": "宋代理学家，大仁者。"
+  },
+  {
+    "canonical_name": "张载",
+    "aliases": [
+      "張"
+    ],
+    "entity_type": "person",
+    "description": "宋代理学家，大仁者。"
+  },
+  {
+    "canonical_name": "朱熹",
+    "aliases": [
+      "朱"
+    ],
+    "entity_type": "person",
+    "description": "宋代理学家，大仁者。"
+  },
+  {
+    "canonical_name": "蚩尤",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "古代部落首领，大恶者。"
+  },
+  {
+    "canonical_name": "共工",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "古代神话人物，大恶者。"
+  },
+  {
+    "canonical_name": "桀",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "夏朝末代君主，大恶者。"
+  },
+  {
+    "canonical_name": "纣",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "商朝末代君主，大恶者。"
+  },
+  {
+    "canonical_name": "秦始皇",
+    "aliases": [
+      "始皇"
+    ],
+    "entity_type": "person",
+    "description": "秦朝开国皇帝，大恶者。"
+  },
+  {
+    "canonical_name": "王莽",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "新朝建立者，大恶者。"
+  },
+  {
+    "canonical_name": "曹操",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "三国时期政治家，大恶者。"
+  },
+  {
+    "canonical_name": "桓温",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "东晋权臣，大恶者。"
+  },
+  {
+    "canonical_name": "安禄山",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐代叛将，大恶者。"
+  },
+  {
+    "canonical_name": "秦桧",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "宋代奸臣，大恶者。"
+  },
+  {
+    "canonical_name": "许由",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "古代隐士，逸士高人。"
+  },
+  {
+    "canonical_name": "陶潜",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "陶渊明，东晋诗人，逸士高人。"
+  },
+  {
+    "canonical_name": "阮籍",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "魏晋名士，竹林七贤之一。"
+  },
+  {
+    "canonical_name": "嵇康",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "魏晋名士，竹林七贤之一。"
+  },
+  {
+    "canonical_name": "刘伶",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "魏晋名士，竹林七贤之一。"
+  },
+  {
+    "canonical_name": "王谢二族",
+    "aliases": [],
+    "entity_type": "group",
+    "description": "东晋王导、谢安两大家族，代表名门望族。"
+  },
+  {
+    "canonical_name": "顾恺之",
+    "aliases": [
+      "顾虎头"
+    ],
+    "entity_type": "person",
+    "description": "东晋画家，逸士高人。"
+  },
+  {
+    "canonical_name": "陈后主",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "陈朝末代皇帝，情痴情种。"
+  },
+  {
+    "canonical_name": "唐明皇",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐玄宗，情痴情种。"
+  },
+  {
+    "canonical_name": "宋徽宗",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "北宋皇帝，艺术家，情痴情种。"
+  },
+  {
+    "canonical_name": "刘庭芝",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐代诗人，情痴情种。"
+  },
+  {
+    "canonical_name": "温庭筠",
+    "aliases": [
+      "温飞卿"
+    ],
+    "entity_type": "person",
+    "description": "唐代词人，情痴情种。"
+  },
+  {
+    "canonical_name": "米芾",
+    "aliases": [
+      "米南宫"
+    ],
+    "entity_type": "person",
+    "description": "宋代书画家，情痴情种。"
+  },
+  {
+    "canonical_name": "石延年",
+    "aliases": [
+      "石曼卿"
+    ],
+    "entity_type": "person",
+    "description": "宋代文学家，情痴情种。"
+  },
+  {
+    "canonical_name": "柳永",
+    "aliases": [
+      "柳耆卿"
+    ],
+    "entity_type": "person",
+    "description": "宋代词人，情痴情种。"
+  },
+  {
+    "canonical_name": "秦观",
+    "aliases": [
+      "秦少游"
+    ],
+    "entity_type": "person",
+    "description": "宋代词人，情痴情种。"
+  },
+  {
+    "canonical_name": "倪瓒",
+    "aliases": [
+      "倪云林"
+    ],
+    "entity_type": "person",
+    "description": "元代画家，逸士高人。"
+  },
+  {
+    "canonical_name": "唐寅",
+    "aliases": [
+      "唐伯虎"
+    ],
+    "entity_type": "person",
+    "description": "明代画家、文学家，逸士高人。"
+  },
+  {
+    "canonical_name": "祝允明",
+    "aliases": [
+      "祝枝山"
+    ],
+    "entity_type": "person",
+    "description": "明代书法家，逸士高人。"
+  },
+  {
+    "canonical_name": "李龟年",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐代音乐家，奇优名倡。"
+  },
+  {
+    "canonical_name": "黄幡绰",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐代宫廷艺人，奇优名倡。"
+  },
+  {
+    "canonical_name": "敬新磨",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "五代后唐伶人，奇优名倡。"
+  },
+  {
+    "canonical_name": "卓文君",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "汉代才女，奇优名倡。"
+  },
+  {
+    "canonical_name": "红拂",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐代传奇人物，奇优名倡。"
+  },
+  {
+    "canonical_name": "薛涛",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "唐代女诗人，奇优名倡。"
+  },
+  {
+    "canonical_name": "崔莺莺",
+    "aliases": [
+      "崔鶯"
+    ],
+    "entity_type": "person",
+    "description": "《西厢记》女主角，奇优名倡。"
+  },
+  {
+    "canonical_name": "朝云",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "苏轼侍妾，奇优名倡。"
+  },
+  {
+    "canonical_name": "宁国府",
+    "aliases": [
+      "宁府"
+    ],
+    "entity_type": "place",
+    "description": "贾氏家族长房宁国公的府邸。"
+  },
+  {
+    "canonical_name": "金陵",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "南京古称，贾府祖籍所在地。"
+  },
+  {
+    "canonical_name": "甄府",
+    "aliases": [
+      "甄家"
+    ],
+    "entity_type": "place",
+    "description": "金陵甄家，与贾府为世交。"
+  },
+  {
+    "canonical_name": "巡盐御史林家",
+    "aliases": [
+      "林家"
+    ],
+    "entity_type": "place",
+    "description": "林如海家，贾雨村在此处馆。"
+  },
+  {
+    "canonical_name": "脂粉钗环",
+    "aliases": [],
+    "entity_type": "object",
+    "description": "女子化妆品和首饰，宝玉周岁抓取之物。"
+  },
+  {
+    "canonical_name": "贾府",
+    "aliases": [],
+    "entity_type": "group",
+    "description": "贾氏家族，包括宁国府和荣国府。"
+  },
+  {
+    "canonical_name": "甄家",
+    "aliases": [
+      "甄府"
+    ],
+    "entity_type": "group",
+    "description": "金陵甄家，与贾府为世交，钦差金陵省体仁院总裁之家。"
+  },
+  {
+    "canonical_name": "史家",
+    "aliases": [
+      "史侯家"
+    ],
+    "entity_type": "group",
+    "description": "金陵世勋史侯家族，贾母娘家。"
+  },
+  {
+    "canonical_name": "王家",
+    "aliases": [
+      "王氏"
+    ],
+    "entity_type": "group",
+    "description": "王夫人、王熙凤的娘家。"
+  },
+  {
+    "canonical_name": "金陵省体仁院",
+    "aliases": [],
+    "entity_type": "group",
+    "description": "甄家所任职的机构，总裁为甄家主人。"
+  },
+  {
+    "canonical_name": "大仁",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "天地正气所生，修治天下之人。"
+  },
+  {
+    "canonical_name": "大恶",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "天地邪气所生，扰乱天下之人。"
+  },
+  {
+    "canonical_name": "情痴情种",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "生于公侯富贵之家，秉正邪二气之人。"
+  },
+  {
+    "canonical_name": "逸士高人",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "生于诗书清贫之族，秉正邪二气之人。"
+  },
+  {
+    "canonical_name": "奇优名倡",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "生于薄祚寒门，秉正邪二气之人。"
+  },
+  {
+    "canonical_name": "邢夫人",
+    "aliases": [
+      "大舅母",
+      "邢氏"
+    ],
+    "entity_type": "person",
+    "description": "贾赦之妻，黛玉的大舅母"
+  },
+  {
+    "canonical_name": "李纨",
+    "aliases": [
+      "珠大嫂子"
+    ],
+    "entity_type": "person",
+    "description": "贾珠之妻，寡居，黛玉称其为珠大嫂子"
+  },
+  {
+    "canonical_name": "癞头和尚",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "曾欲化黛玉出家的疯癫和尚"
+  },
+  {
+    "canonical_name": "黛玉之母",
+    "aliases": [
+      "姑妈",
+      "贾敏"
+    ],
+    "entity_type": "person",
+    "description": "贾母之女，林如海之妻，已故"
+  },
+  {
+    "canonical_name": "奶娘",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "黛玉的奶妈，随黛玉进京"
+  },
+  {
+    "canonical_name": "荣府几个老妇人",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "荣国府派去接黛玉的仆妇"
+  },
+  {
+    "canonical_name": "三等仆妇",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "荣国府中等级较低的仆妇"
+  },
+  {
+    "canonical_name": "轿夫",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "抬轿子的仆役"
+  },
+  {
+    "canonical_name": "婆子们",
+    "aliases": [
+      "众婆子"
+    ],
+    "entity_type": "person",
+    "description": "荣国府中的老年女仆"
+  },
+  {
+    "canonical_name": "小厮",
+    "aliases": [
+      "众小厮"
+    ],
+    "entity_type": "person",
+    "description": "荣国府中的年轻男仆"
+  },
+  {
+    "canonical_name": "三个奶嬷嬷",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "照顾三位姑娘的奶妈"
+  },
+  {
+    "canonical_name": "五六個丫鬟",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "伺候三位姑娘的丫鬟"
+  },
+  {
+    "canonical_name": "穿红着绿的丫头",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "贾母房中的丫鬟"
+  },
+  {
+    "canonical_name": "两个老嬷嬷",
+    "aliases": [],
+    "entity_type": "person",
+    "description": "贾母派去带黛玉见母舅的老仆"
+  },
+  {
+    "canonical_name": "雨村小童",
+    "aliases": [
+      "小童"
+    ],
+    "entity_type": "person",
+    "description": "贾雨村带的两个书童"
+  },
+  {
+    "canonical_name": "神京",
+    "aliases": [
+      "都中"
+    ],
+    "entity_type": "place",
+    "description": "京城，故事发生地"
+  },
+  {
+    "canonical_name": "金陵应天府",
+    "aliases": [
+      "应天府"
+    ],
+    "entity_type": "place",
+    "description": "贾雨村补缺上任的地方"
+  },
+  {
+    "canonical_name": "垂花门",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "荣国府内院入口，黛玉下轿处"
+  },
+  {
+    "canonical_name": "穿堂",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "荣国府内连接前后的厅堂"
+  },
+  {
+    "canonical_name": "正房大院",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "贾母居住的正院"
+  },
+  {
+    "canonical_name": "仪门",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "贾赦宅院的大门"
+  },
+  {
+    "canonical_name": "黑油大门",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "贾赦宅院的大门"
+  },
+  {
+    "canonical_name": "西角门",
+    "aliases": [],
+    "entity_type": "place",
+    "description": "荣国府侧门，黛玉由此进入"
+  },
+  {
+    "canonical_name": "紫檀架子大理石大插屏",
+    "aliases": [
+      "插屏"
+    ],
+    "entity_type": "object",
+    "description": "荣国府穿堂中的大型装饰屏风"
+  },
+  {
+    "canonical_name": "翠幄青车",
+    "aliases": [],
+    "entity_type": "object",
+    "description": "邢夫人带黛玉出行所乘车辆"
+  },
+  {
+    "canonical_name": "人參養榮丸",
+    "aliases": [],
+    "entity_type": "object",
+    "description": "黛玉常服用的补药"
+  },
+  {
+    "canonical_name": "宗侄名帖",
+    "aliases": [],
+    "entity_type": "object",
+    "description": "贾雨村投递的拜帖"
+  },
+  {
+    "canonical_name": "敕造宁国府匾",
+    "aliases": [],
+    "entity_type": "object",
+    "description": "宁国府大门上的匾额"
+  },
+  {
+    "canonical_name": "月钱",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "荣国府内发放的零用钱"
+  },
+  {
+    "canonical_name": "不足之症",
+    "aliases": [],
+    "entity_type": "concept",
+    "description": "黛玉体弱多病的体质"
+  }
+]

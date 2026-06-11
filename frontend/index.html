@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HongLouMeng RAG</title>
+    <link rel="stylesheet" href="/static/styles.css?v=2" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="/">
+          <span class="brand-mark">石</span>
+          <span>
+            <strong>HongLouMeng RAG</strong>
+            <small>memory-grounded reading assistant</small>
+          </span>
+        </a>
+        <nav class="nav">
+          <a href="/graph">Graph</a>
+          <a href="/api/health">Health</a>
+        </nav>
+      </header>
+
+      <main class="workspace">
+        <section class="query-pane" aria-label="Ask a question">
+          <div class="query-copy">
+            <p class="eyebrow">Dream of the Red Chamber</p>
+            <h1>Ask the memory.</h1>
+            <p><span>红楼梦</span> retrieval workspace</p>
+          </div>
+
+          <form id="ask-form" class="ask-form">
+            <label for="question">Question</label>
+            <textarea
+              id="question"
+              name="question"
+              rows="7"
+              autocomplete="off"
+              spellcheck="false"
+            >刘姥姥一进荣国府时，是通过谁引见见到王熙凤的？请直接回答。</textarea>
+
+            <div class="controls">
+              <div class="field compact">
+                <label for="top-k">Top K</label>
+                <input id="top-k" type="number" min="1" max="20" value="12" />
+              </div>
+              <label class="switch" title="适合具体情节/事件/时间线问题，如「谁去了哪里」「发生了什么」">
+                <input id="use-episodic" type="checkbox" checked />
+                <span>Episodic</span>
+              </label>
+              <label class="switch" title="适合人物关系/身份/性格/长期模式问题，如「A和B是什么关系」">
+                <input id="use-semantic" type="checkbox" checked />
+                <span>Semantic</span>
+              </label>
+            </div>
+
+            <div class="memory-hints">
+              <div class="hint episodic-hint">
+                <strong>情节记忆</strong>
+                <span>适合：具体事件、时间线、对话、原文定位</span>
+              </div>
+              <div class="hint semantic-hint">
+                <strong>语义记忆</strong>
+                <span>适合：人物关系、身份、性格、长期模式</span>
+              </div>
+            </div>
+
+            <div class="actions">
+              <button id="submit-button" type="submit">
+                <span>Ask</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M3 10h12.2l-4.6-4.6L12 4l7 7-7 7-1.4-1.4 4.6-4.6H3v-2z" />
+                </svg>
+              </button>
+              <button id="clear-button" type="button" class="secondary">Clear</button>
+            </div>
+          </form>
+
+          <div class="samples" aria-label="Sample questions">
+            <button type="button">宝玉和通灵宝玉是什么关系？</button>
+            <button type="button">王熙凤出场时有什么特点？</button>
+          </div>
+        </section>
+
+        <section class="result-pane" aria-live="polite">
+          <div id="empty-state" class="empty-state">
+            <div class="empty-mark">问</div>
+            <h2>Awaiting question</h2>
+            <p>HongLouMeng RAG</p>
+          </div>
+
+          <div id="loading-state" class="loading-state hidden">
+            <div class="spinner"></div>
+            <div>
+              <h2 id="loading-title">Retrieving memory</h2>
+              <p id="loading-detail">准备中...</p>
+            </div>
+          </div>
+
+          <div id="result" class="result hidden">
+            <div class="answer-header">
+              <p class="eyebrow">Answer</p>
+              <div id="route-pills" class="route-pills"></div>
+            </div>
+            <article id="answer" class="answer"></article>
+
+            <div class="section-block">
+              <div class="section-title">
+                <h2>Citations</h2>
+                <span id="citation-count">0</span>
+              </div>
+              <div id="citations" class="citations"></div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-title">
+                <h2>Retrieved Contexts</h2>
+                <span id="context-count">0</span>
+              </div>
+              <div id="contexts" class="contexts"></div>
+            </div>
+          </div>
+
+          <div id="error-state" class="error-state hidden">
+            <h2>Request failed</h2>
+            <p id="error-message"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js?v=3"></script>
+  </body>
+</html>

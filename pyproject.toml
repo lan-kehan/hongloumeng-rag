@@ -1,0 +1,22 @@
+[project]
+name = "hongloumeng-rag-release"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "networkx",
+    "chromadb>=1.5.9",
+    "sqlite-utils",
+    "numpy",
+    "scikit-learn",
+    "rank-bm25",
+    "openai",
+    "httpx[socks]",
+    "tenacity",
+    "python-dotenv",
+    "orjson",
+    "tqdm",
+    "zhconv",
+]

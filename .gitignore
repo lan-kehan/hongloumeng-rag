@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.github
+.claude
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
+bench_*.json
+
+# Local model cache (baked into Docker image at build time)
+.cache/
+data/memory/.llm_cache/

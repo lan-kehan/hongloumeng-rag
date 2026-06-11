@@ -1,0 +1,15 @@
+.venv/
+.git/
+.github/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
+bench_*.json
+tests/
+fill_gpus.py
+data/memory/.llm_cache/
